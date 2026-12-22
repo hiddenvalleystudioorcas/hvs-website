@@ -101,7 +101,7 @@ p{margin:0 0 1rem;max-width:40rem}
 .pano{margin:0 auto 3rem;text-align:center}
 .pano img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 0 0 1px var(--line)}
 .pano figcaption{margin-top:.75rem;font-size:.875rem;font-style:italic;color:var(--muted)}
-.mail{display:inline-block;margin-top:.5rem;font-size:1.5rem;font-weight:600;letter-spacing:-.01em}
+.mail{display:inline-block;max-width:100%;overflow-wrap:anywhere;margin-top:.5rem;font-size:min(1.5rem,calc((100vw - 2.5rem) / 18.5));font-weight:600;letter-spacing:-.01em}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9375rem;text-align:center;border-top:1px solid var(--line)}
 @media (max-width:720px){
   .cards{grid-template-columns:1fr}
